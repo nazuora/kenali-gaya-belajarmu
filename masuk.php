@@ -10,7 +10,7 @@ require __DIR__ . '/config/koneksi.php';
 
 // Mengalihkan pengguna yang sudah login langsung ke halaman kuis
 if (isset($_SESSION['user']) && !empty($_SESSION['user'])) {
-    header('Location: ' . url('/kuis.php'));
+    header('Location: ' . url('/petunjuk.php'));
     exit;
 }
 
