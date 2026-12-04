@@ -873,6 +873,7 @@ footer {
   border-top: 2px solid var(--line);
   color: var(--muted);
   font-size: .9rem;
+  text-align: center;
 }
 
 @media (max-width: 760px) {
